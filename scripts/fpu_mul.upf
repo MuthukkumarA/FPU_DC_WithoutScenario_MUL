@@ -1,0 +1,26 @@
+#power domain PDm 
+#supply port VDD VDDo VSS
+#related supply -power VDDo -ground VSS
+#domain supply -primary power VDD 
+#              -primary_ground  VSS
+
+
+create_power_domain PDm -include_scope
+
+create_supply_port VDD 
+create_supply_port VDDo 
+create_supply_port VSS
+
+create_supply_net VDD
+create_supply_net VDDo
+create_supply_net VSS
+
+
+
+connect_supply_net VDD -ports VDD
+connect_supply_net VDDo -ports VDDo
+connect_supply_net VSS -ports VSS
+
+set_domain_supply_net PDm -primary_power_net VDD -primary_ground_net VSS
+set_related_supply_net -power VDDo -ground VSS
+

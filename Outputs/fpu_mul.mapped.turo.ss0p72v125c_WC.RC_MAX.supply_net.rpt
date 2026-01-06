@@ -1,0 +1,40 @@
+ 
+****************************************
+Report : supply_net
+Design : fpu_mul
+Version: T-2022.03-SP4
+Date   : Sun Aug 10 22:01:52 2025
+****************************************
+
+------------------------------------------------------------------------------
+
+ Supply Net            : VDD
+ Current Scope         : fpu_mul
+ Operating Voltage     : -- Maximum --    -- Minimum --   
+                            (0.72)           (0.72)
+
+ Supply States         : No supply states defined for the net. 
+ Power Domain          : PDm(*)  
+
+------------------------------------------------------------------------------
+
+ Supply Net            : VDDo
+ Current Scope         : fpu_mul
+ Operating Voltage     : -- Maximum --    -- Minimum --   
+                            (0.60)           (0.60)
+
+ Supply States         : No supply states defined for the net. 
+ Power Domain          : PDm  
+
+------------------------------------------------------------------------------
+
+ Supply Net            : VSS
+ Current Scope         : fpu_mul
+ Operating Voltage     : -- Maximum --    -- Minimum --   
+                            (0.00)           (0.00)
+
+ Supply States         : No supply states defined for the net. 
+ Power Domain          : PDm(*)  
+
+------------------------------------------------------------------------------
+1

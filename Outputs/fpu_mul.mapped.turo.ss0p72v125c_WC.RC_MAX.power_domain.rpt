@@ -1,0 +1,25 @@
+ 
+****************************************
+Report : power_domain
+Design : fpu_mul
+Version: T-2022.03-SP4
+Date   : Sun Aug 10 22:01:52 2025
+****************************************
+
+------------------------------------------------------------------------------
+
+ Power Domain             : PDm
+ Current Scope            : fpu_mul
+ Elements                 : <top_level>
+ Available Supply Nets    : VDD, VDDo, VSS
+ Available Supply Sets    : 
+
+ Connections                -- Power --             -- Ground --
+ Primary:                   VDD                     VSS
+   (Max Op. Voltage)         (0.72)                  (0.00)
+
+ Voltage-Area information:
+ Voltage Area undefined for the power domain.
+
+------------------------------------------------------------------------------
+1
