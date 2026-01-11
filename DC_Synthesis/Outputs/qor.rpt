@@ -1,0 +1,146 @@
+ 
+****************************************
+Report : qor
+Design : fpu_mul
+Scenario(s): turo.ss0p72v125c_WC.RC_MAX
+Version: T-2022.03-SP4
+Date   : Sun Aug 10 22:01:36 2025
+****************************************
+
+
+  Scenario 'turo.ss0p72v125c_WC.RC_MAX'
+  Timing Path Group 'in2out'
+  -----------------------------------
+  Levels of Logic:               4.00
+  Critical Path Length:          0.15
+  Critical Path Slack:           0.85
+  Critical Path Clk Period:      2.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Scenario 'turo.ss0p72v125c_WC.RC_MAX'
+  Timing Path Group 'in2reg'
+  -----------------------------------
+  Levels of Logic:               5.00
+  Critical Path Length:          0.29
+  Critical Path Slack:           0.21
+  Critical Path Clk Period:      2.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Scenario 'turo.ss0p72v125c_WC.RC_MAX'
+  Timing Path Group 'rclk'
+  -----------------------------------
+  Levels of Logic:               5.00
+  Critical Path Length:          0.28
+  Critical Path Slack:           1.20
+  Critical Path Clk Period:      2.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Scenario 'turo.ss0p72v125c_WC.RC_MAX'
+  Timing Path Group 'reg2out'
+  -----------------------------------
+  Levels of Logic:               4.00
+  Critical Path Length:          0.18
+  Critical Path Slack:           1.32
+  Critical Path Clk Period:      2.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Scenario 'turo.ss0p72v125c_WC.RC_MAX'
+  Timing Path Group 'reg2reg'
+  -----------------------------------
+  Levels of Logic:              79.00
+  Critical Path Length:          1.83
+  Critical Path Slack:           0.14
+  Critical Path Clk Period:      2.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:       2879
+  Hierarchical Port Count:      35057
+  Leaf Cell Count:              12812
+  Buf/Inv Cell Count:             851
+  Buf Cell Count:                 239
+  Inv Cell Count:                 612
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:     11167
+  Sequential Cell Count:         1645
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:     4808.875098
+  Noncombinational Area:  1813.251623
+  Buf/Inv Area:            172.716000
+  Total Buffer Area:            64.02
+  Total Inverter Area:         108.69
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  Net XLength        :       43251.45
+  Net YLength        :       46928.99
+  -----------------------------------
+  Cell Area:              6622.126721
+  Design Area:            6622.126721
+  Net Length        :        90180.44
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         14374
+  Nets With Violations:            94
+  Max Trans Violations:             5
+  Max Cap Violations:              90
+  -----------------------------------
+
+
+  Hostname: mavenserver-RH3
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    1.06
+  Logic Optimization:                 33.14
+  Mapping Optimization:               71.38
+  -----------------------------------------
+  Overall Compile Time:              420.62
+  Overall Compile Wall Clock Time:   231.12
+
+  --------------------------------------------------------------------
+
+  Scenario: turo.ss0p72v125c_WC.RC_MAX   WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Scenario: turo.ss0p72v125c_WC.RC_MAX  (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

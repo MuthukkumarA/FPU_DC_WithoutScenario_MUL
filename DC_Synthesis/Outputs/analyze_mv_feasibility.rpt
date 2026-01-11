@@ -1,0 +1,392 @@
+ 
+****************************************
+Report : resolved_strategy
+Design : fpu_mul
+Version: T-2022.03-SP4
+Date   : Sun Aug 10 21:49:55 2025
+****************************************
+
+Attributes that prevent power management cell insertion
+      dt - dont_touch
+      an - analog net
+     pad - pad-port path
+      pg - power/ground pin
+      da - dangling pin
+
+Resolved Isolation strategies: No strategies to report
+
+Resolved Level shifter strategies: No strategies to report
+
+Resolved Repeater strategies: No strategies to report
+
+Resolved Retention strategies: No strategies to report
+Warning: Found 773 pin to pin connections requiring level shifter(s).  (MV-229)
+Warning: Found 504 level shifter library cell(s) that are not in the correct power and ground(PG) pin format. (MV-167)
+
+Non-default variable settings:
+--------------------------------------------------------------------------------
+No non-default variable values to report
+--------------------------------------------------------------------------------
+
+Isolation mapping failures:
+
+Element(s)                                  Strategy   Domain     Clamp Sense Reasons
+--------------------------------------------------------------------------------------------------------------
+Isolation mapping should succeed.
+--------------------------------------------------------------------------------------------------------------
+
+Enable level shifter mapping failures:
+
+Element(s)                                  Strategy   Domain     Clamp Sense Reasons
+--------------------------------------------------------------------------------------------------------------
+Enable level shifter mapping should succeed.
+--------------------------------------------------------------------------------------------------------------
+
+
+
+Level shifter insertion failures:
+
+Index  Path Drivers                                   Reasons
+----------------------------------------------------------------------------------------------------
+1      fpu_mul_exp_dp/i_mul_exp_out/q_reg[0]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+2      fpu_mul_ctl/i_m6stg_opdec/q_reg[0]/Q           PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+3      fpu_mul_ctl/i_mul_sign_out/q_reg[0]/Q          PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+4      fpu_mul_exp_dp/i_mul_exp_out/q_reg[8]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+5      fpu_mul_exp_dp/i_mul_exp_out/q_reg[5]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+6      fpu_mul_exp_dp/i_mul_exp_out/q_reg[1]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+7      fpu_mul_exp_dp/i_mul_exp_out/q_reg[9]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+8      fpu_mul_exp_dp/i_mul_exp_out/q_reg[2]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+9      fpu_mul_exp_dp/i_mul_exp_out/q_reg[10]/Q       PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+10     fpu_mul_exp_dp/i_mul_exp_out/q_reg[7]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+11     fpu_mul_exp_dp/i_mul_exp_out/q_reg[4]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+12     fpu_mul_exp_dp/i_mul_exp_out/q_reg[3]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+13     fpu_mul_exp_dp/i_mul_exp_out/q_reg[6]/Q        PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+14     fpu_mul_frac_dp/i_mul_frac_out/q_reg[3]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+15     fpu_mul_ctl/C612/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+16     fpu_mul_ctl/C620/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+17     fpu_mul_ctl/C632/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+18     fpu_mul_ctl/C616/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+19     fpu_mul_ctl/C640/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+20     fpu_mul_ctl/C636/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+21     fpu_mul_ctl/i_mul_pipe_active/q_reg[0]/Q       PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+22     fpu_mul_ctl/C608/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+23     fpu_mul_ctl/C531/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+24     fpu_mul_ctl/C739/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+25     fpu_mul_ctl/C602/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+26     fpu_mul_ctl/i_mul_uf_out/q_reg[0]/Q            PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+27     fpu_mul_ctl/i_m6stg_opdec/q_reg[1]/Q           PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+28     fpu_mul_ctl/C624/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+29     fpu_mul_ctl/C644/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+30     fpu_mul_ctl/i_mul_nv_out/q_reg[0]/Q            PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+31     fpu_mul_ctl/C628/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+32     fpu_mul_ctl/C758/Z                             PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+33     fpu_mul_frac_dp/i_mul_frac_out/q_reg[1]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+34     fpu_mul_frac_dp/i_mul_frac_out/q_reg[2]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+35     fpu_mul_frac_dp/i_mul_frac_out/q_reg[0]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+36     fpu_mul_frac_dp/i_mul_frac_out/q_reg[35]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+37     fpu_mul_frac_dp/i_mul_frac_out/q_reg[34]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+38     fpu_mul_frac_dp/i_mul_frac_out/q_reg[31]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+39     fpu_mul_frac_dp/i_mul_frac_out/q_reg[33]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+40     fpu_mul_frac_dp/i_mul_frac_out/q_reg[32]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+41     fpu_mul_frac_dp/i_mul_frac_out/q_reg[43]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+42     fpu_mul_frac_dp/i_mul_frac_out/q_reg[44]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+43     fpu_mul_frac_dp/i_mul_frac_out/q_reg[38]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+44     fpu_mul_frac_dp/i_mul_frac_out/q_reg[37]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+45     fpu_mul_frac_dp/i_mul_frac_out/q_reg[36]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+46     fpu_mul_frac_dp/i_mul_frac_out/q_reg[48]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+47     fpu_mul_frac_dp/i_mul_frac_out/q_reg[40]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+48     fpu_mul_frac_dp/i_mul_frac_out/q_reg[42]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+49     fpu_mul_frac_dp/i_mul_frac_out/q_reg[47]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+50     fpu_mul_frac_dp/i_mul_frac_out/q_reg[49]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+51     fpu_mul_frac_dp/i_mul_frac_out/q_reg[45]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+52     fpu_mul_frac_dp/i_mul_frac_out/q_reg[39]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+53     fpu_mul_frac_dp/i_mul_frac_out/q_reg[51]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+54     fpu_mul_frac_dp/i_mul_frac_out/q_reg[46]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+55     fpu_mul_frac_dp/i_mul_frac_out/q_reg[50]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+56     fpu_mul_frac_dp/i_mul_frac_out/q_reg[41]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+57     fpu_mul_frac_dp/i_mul_frac_out/q_reg[15]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+58     fpu_mul_frac_dp/i_mul_frac_out/q_reg[9]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+59     fpu_mul_frac_dp/i_mul_frac_out/q_reg[16]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+60     fpu_mul_frac_dp/i_mul_frac_out/q_reg[21]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+61     fpu_mul_frac_dp/i_mul_frac_out/q_reg[28]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+62     fpu_mul_frac_dp/i_mul_frac_out/q_reg[11]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+63     fpu_mul_frac_dp/i_mul_frac_out/q_reg[4]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+64     fpu_mul_frac_dp/i_mul_frac_out/q_reg[27]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+65     fpu_mul_frac_dp/i_mul_frac_out/q_reg[14]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+66     fpu_mul_frac_dp/i_mul_frac_out/q_reg[24]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+67     fpu_mul_frac_dp/i_mul_frac_out/q_reg[18]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+68     fpu_mul_frac_dp/i_mul_frac_out/q_reg[8]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+69     fpu_mul_frac_dp/i_mul_frac_out/q_reg[7]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+70     fpu_mul_frac_dp/i_mul_frac_out/q_reg[6]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+71     fpu_mul_frac_dp/i_mul_frac_out/q_reg[13]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+72     fpu_mul_frac_dp/i_mul_frac_out/q_reg[26]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+73     fpu_mul_frac_dp/i_mul_frac_out/q_reg[5]/Q      PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+74     fpu_mul_frac_dp/i_mul_frac_out/q_reg[29]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+75     fpu_mul_frac_dp/i_mul_frac_out/q_reg[22]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+76     fpu_mul_frac_dp/i_mul_frac_out/q_reg[19]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+77     fpu_mul_frac_dp/i_mul_frac_out/q_reg[17]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+78     fpu_mul_frac_dp/i_mul_frac_out/q_reg[10]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+79     fpu_mul_frac_dp/i_mul_frac_out/q_reg[30]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+80     fpu_mul_frac_dp/i_mul_frac_out/q_reg[12]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+81     fpu_mul_frac_dp/i_mul_frac_out/q_reg[25]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+82     fpu_mul_frac_dp/i_mul_frac_out/q_reg[20]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+83     fpu_mul_frac_dp/i_mul_frac_out/q_reg[23]/Q     PVT mismatch;
+                                                      Main rail violation;
+                                                      Core logic pin
+
+----------------------------------------------------------------------------------------------------
+
+PVT mismatch:                       Library cell(s) do not match operating condition
+Main rail violation:                Level shifter library cell(s) cannot be used because the standard main r-\
+                                    ail of the cell does not match the domain’s primary voltage
+Core logic pin:                     Level shifter are not inserted because insertion target pin is a core lo-\
+                                    gic
+
+Error: Not all the isolation, enable level shifter and level shifter cells can be mapped. (UPF-909)
+0

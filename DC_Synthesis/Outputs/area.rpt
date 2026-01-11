@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : fpu_mul
+Version: T-2022.03-SP4
+Date   : Sun Aug 10 22:01:36 2025
+****************************************
+
+Library(s) Used:
+
+    saed14rvt_ulvl_ss0p72v125c_i0p6v (File: /home1/14_nmts/14_nmts/stdcell_rvt/db_ccs/saed14rvt_ulvl_ss0p72v125c_i0p6v.db)
+    saed14rvt_ss0p72v125c (File: /home1/14_nmts/14_nmts/stdcell_rvt/db_ccs/saed14rvt_ss0p72v125c.db)
+
+Number of ports:                        35306
+Number of nets:                         43626
+Number of cells:                        15750
+Number of combinational cells:          11167
+Number of sequential cells:              1645
+Number of macros/black boxes:               0
+Number of buf/inv:                        851
+Number of references:                      12
+
+Combinational area:               4808.875098
+Buf/Inv area:                      172.716000
+Noncombinational area:            1813.251623
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  6622.126721
+Total area:                 undefined
+1

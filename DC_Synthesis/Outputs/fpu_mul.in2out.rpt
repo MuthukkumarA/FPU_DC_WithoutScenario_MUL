@@ -1,0 +1,51 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -group in2out
+        -max_paths 1
+Design : fpu_mul
+Scenario(s): turo.ss0p72v125c_WC.RC_MAX
+Version: T-2022.03-SP4
+Date   : Sun Aug 10 22:01:36 2025
+****************************************
+
+ * Some/all delay information is back-annotated.
+Wire Load Model Mode: Inactive.
+
+  Startpoint: mul_dest_rdya
+              (input port clocked by rclk)
+  Endpoint: m6stg_id_in[6]
+            (output port clocked by rclk)
+  Scenario: turo.ss0p72v125c_WC.RC_MAX
+  Path Group: in2out
+  Path Type: max
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock rclk (rise edge)                                  0.00       0.00      
+  clock network delay (ideal)                             0.00       0.00      
+  input external delay                                    0.50       0.50 f    
+  mul_dest_rdya (in)                                      0.00       0.50 f    
+  mul_dest_rdya_UPF_LS/X (SAEDRVT14_LVLUBUF_IY2V1_1)      0.02 *     0.52 f    0.72
+  fpu_mul_ctl/mul_dest_rdya (fpu_mul_fpu_mul_ctl_0)       0.00       0.52 f    
+  fpu_mul_ctl/U50/X (SAEDRVT14_NR2_MM_1)                  0.03 *     0.55 r    0.72
+  fpu_mul_ctl/U87/X (SAEDRVT14_INV_S_0P5)                 0.04 *     0.59 f    0.72
+  fpu_mul_ctl/U106/X (SAEDRVT14_AO32_U_0P5)               0.05 *     0.65 f    0.72
+  fpu_mul_ctl/m6stg_id_in[6] (fpu_mul_fpu_mul_ctl_0)      0.00       0.65 f    
+  m6stg_id_in[6] (out)                                    0.00 *     0.65 f    
+  data arrival time                                                  0.65      
+
+  clock rclk (rise edge)                                  2.00       2.00      
+  clock network delay (ideal)                             0.00       2.00      
+  output external delay                                  -0.50       1.50      
+  data required time                                                 1.50      
+  ------------------------------------------------------------------------------------
+  data required time                                                 1.50      
+  data arrival time                                                 -0.65      
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                        0.85      
+
+
+1
